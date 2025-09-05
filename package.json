@@ -1,0 +1,12 @@
+{
+  "name": "desafio-abrigo-animais",
+  "version": "1.0.0",
+  "main": "src/abrigo-animais.js",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "type": "module"
+}
